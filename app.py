@@ -660,9 +660,9 @@ Tutte le tubazioni, qualunque sia il tipo di posa, dovranno avere andamento prev
 
 3.4.6 Colonnina 
 
-La stazione di ricarica è classificabile come “Ambienti ed applicazioni particolari, Alimentazione di veicoli elettrici” della Norma CEI 64-8:2012:06, variante V1:2013:07, Sezione 722.
-Il modo di ricarica sarà tipo 3 e 4, mentre il modo di connessione sarà di tipo B e C (Norma CEI EN 61851-1:2012-05).
-Attualmente la norma, che riporta le prescrizioni necessarie per la ricarica dei veicoli elettrici, è la Norma CEI EN 61851-1:2012-05 “Sistema di ricarica conduttiva dei veicoli elettrici – Parte 1: Prescrizioni generali
+La stazione di ricarica è classificabile come “Ambienti ed applicazioni particolari, Alimentazione di veicoli elettrici” della Norma CEI 64-8:2024 (9ª edizione), Sezione 722.
+Il modo di ricarica sarà tipo 3 e 4, mentre il modo di connessione sarà di tipo B e C (Norma CEI EN IEC 61851-1).
+Attualmente la norma, che riporta le prescrizioni necessarie per la ricarica dei veicoli elettrici, è la Norma CEI EN IEC 61851-1 “Sistema di ricarica conduttiva dei veicoli elettrici – Parte 1: Prescrizioni generali
 “…con riferimento ai modi di carica in corrente alternata adottati in Italia, al fine di garantire la necessaria sicurezza durante la carica conduttiva dei veicoli elettrici, quando questa viene eseguita in ambienti aperti a terzi deve essere adottato il Modo di carica 3”.
 
 Sulla base delle classificazioni realizzate da Cives ed Eurelectric, il Piano Nazionale individua le seguenti classi di infrastrutture di ricarica sulla base della capacità di erogazione dell’energia:
@@ -691,7 +691,7 @@ dove:
 Per quanto riguarda il soddisfacimento della seconda condizione, si terrà presente che:
 
 •	gli interruttori per uso domestico o similare (norma CEI 23-3 e 23-18) hanno una corrente di funzionamento If = 1,45 x In;
-•	gli interruttori conformi alla norma CEI 17-5 hanno una corrente di funzionamento If = 1,35 x In, per correnti nominali fino a 63 A e If = 1,25 x In, per valori della corrente nominale superiori a 63 A.
+•	gli interruttori conformi alla norma CEI EN 60947-2 (ex CEI 17-5) hanno una corrente convenzionale di funzionamento If = 1,30 x In.
 •	Quando la protezione dalle sovracorrenti sarà effettuata con fusibili si terranno presenti le relazioni in normativa applicabile.
 3.5.2 Cortocircuiti (CEI 64-8 art. 434.3)
 Per la protezione da corto circuito (CEI 64-8 art. 434.3), affinché la temperatura dei conduttori non superi il valore massimo ammissibile, si dovrà tener conto della relazione seguente:
@@ -700,10 +700,10 @@ dove:
 •	I = corrente di corto circuito in Ampere;
 •	t = durata del corto circuito in secondi;
 •	K = fattore relativo alla natura dell'isolante
--	115 per cavo in rame con guaina esterna in PVC;
--	135 per cavi in rame isolati con gomma ordinaria o gomma butilica;
--	143 per cavi in rame isolati con gomma etilenpropilenica e propilene reticolato.
-•	S = sezione del conduttore in mm.
+-	115 per cavi in rame isolati in PVC (sezioni ≤ 300 mm²);
+-	141 per cavi in rame isolati in gomma ordinaria o butilica (60 °C);
+-	143 per cavi in rame isolati in gomma etilenpropilenica (EPR/HEPR) o polietilene reticolato (XLPE).
+•	S = sezione del conduttore in mm².
 
 3.6 Protezione dai contatti indiretti
 
