@@ -4,7 +4,9 @@ from dataclasses import dataclass
 from math import sqrt
 from typing import Dict, Tuple, Optional
 
-# Tabelle semplificate R e X (ohm/km) per rame, isolante PVC 70°C (valori tipici/indicativi).
+# Tabelle semplificate R e X (ohm/km) per rame. ATTENZIONE: i valori di R sono a 20 °C
+# (IEC 60228, classe 2); in caduta_tensione() vengono riportati a 70 °C (temperatura di esercizio PVC)
+# con α = 0,00393 1/°C, così da non sottostimare la caduta di tensione (~ +20 %).
 # Per uso "relazione DiCo" (verifiche di massima). In contesti critici usare dati di catalogo/cavi reali.
 RX_CU_70C_OHM_KM: Dict[float, Tuple[float, float]] = {
     1.5: (12.10, 0.080),
@@ -21,6 +23,10 @@ RX_CU_70C_OHM_KM: Dict[float, Tuple[float, float]] = {
     120: (0.153,0.052),
     150: (0.124,0.051),
 }
+
+ALFA_CU = 0.00393          # coefficiente di temperatura del rame [1/°C]
+THETA_ESERCIZIO_C = 70.0   # temperatura di riferimento per il calcolo di ΔV
+
 
 @dataclass
 class DropResult:
@@ -72,6 +78,7 @@ def caduta_tensione(
                     break
     else:
         r, x = RX_CU_70C_OHM_KM[sezione_mm2]
+    r = r * (1.0 + ALFA_CU * (THETA_ESERCIZIO_C - 20.0))
     l_km = l_m / 1000.0
     term = (r * cosphi + x * sinphi) * l_km
     if alimentazione.lower().startswith("mono"):
